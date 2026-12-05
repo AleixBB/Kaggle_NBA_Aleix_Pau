@@ -1,0 +1,6 @@
+# Dades (massa grans per a GitHub)
+data/*
+!data/README.md
+
+# macOS
+.DS_Store
