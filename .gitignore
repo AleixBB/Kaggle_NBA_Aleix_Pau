@@ -3,7 +3,7 @@
 # el límit de GitHub. Es descarrega seguint data/README.md.
 data/*
 !data/README.md
-# La mostra reduïda (~3 MB) SÍ es versiona perquè el notebook funcioni sense descarregar res
+# Les dades reduïdes (~9 MB) SÍ es versionen perquè el notebook funcioni sense descarregar res
 !data/sample/
 !data/sample/*.csv.gz
 
