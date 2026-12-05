@@ -1,6 +1,23 @@
-# Dades (massa grans per a GitHub)
+# --- Dades ---
+# El dataset complet de Kaggle (~1,9 GB) NO es puja: hi ha fitxers de més de 100 MB,
+# el límit de GitHub. Es descarrega seguint data/README.md.
 data/*
 !data/README.md
+# La mostra reduïda (~3 MB) SÍ es versiona perquè el notebook funcioni sense descarregar res
+!data/sample/
+!data/sample/*.csv.gz
 
-# macOS
+# --- Models entrenats (es poden regenerar) ---
+models/*
+!models/.gitkeep
+
+# --- Python / Jupyter ---
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# --- Sistema ---
 .DS_Store
