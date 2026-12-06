@@ -21,7 +21,8 @@ Quants punts farà un jugador de l'NBA en el seu proper partit?
 │   ├── README.md          com obtenir les dades
 │   └── sample/            dades reduïdes versionades (~9 MB)
 ├── notebooks/
-│   └── 01_exploration.ipynb   exploració de dades (EDA)
+│   ├── 01_exploration.ipynb   exploració de dades (EDA)
+│   └── 02_models.ipynb        models (en construcció: pas 1, baselines)
 ├── src/
 │   └── config.py          rutes, llavor i decisions comunes
 ├── models/                models entrenats (no es versionen)
@@ -44,7 +45,7 @@ No cal descarregar res: el notebook fa servir `data/sample/`. La llavor (`SEED =
 
 *(Per completar quan hi hagi el notebook de models.)*
 
-- Mètrica: **MAE** en punts. Baseline "mitjana dels 10 partits anteriors del jugador": MAE ≈ 4,8 a la validació 2022-23.
+- Mètrica: **MAE** en punts. Millor baseline (mitjana de punts de la temporada fins ara): MAE ≈ 4,71 en validació creuada temporal (4 temporades, 2019-20 a 2022-23).
 - Les estadístiques del mateix partit (minuts, tirs) i les mitjanes que inclouen el partit són **fuites de dades** i s'exclouen.
 
 ## Declaració d'ús d'IA
