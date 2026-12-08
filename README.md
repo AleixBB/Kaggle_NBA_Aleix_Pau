@@ -15,7 +15,7 @@ Quants punts farà un jugador de l'NBA en el seu proper partit?
 - Al repositori hi ha les dades reduïdes a `data/sample/` (~9 MB); el dataset complet no es puja per mida. Mireu [`data/README.md`](data/README.md).
 
 ## Estructura
-
+Així hem decidit estructurar el nostre projecte:
 ```
 ├── data/
 │   ├── README.md          com obtenir les dades
