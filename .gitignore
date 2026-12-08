@@ -7,9 +7,11 @@ data/*
 !data/sample/
 !data/sample/*.csv.gz
 
-# --- Models entrenats (es poden regenerar) ---
+# --- Models entrenats ---
+# Es versiona només el model final (petit i comprimit); la resta es poden regenerar
 models/*
 !models/.gitkeep
+!models/gradient_boosting.joblib
 
 # --- Python / Jupyter ---
 __pycache__/

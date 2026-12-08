@@ -25,7 +25,8 @@ Així hem decidit estructurar el nostre projecte:
 │   └── 02_models.ipynb        models: baselines, 5 models, tria i avaluació al test
 ├── src/
 │   └── config.py          rutes, llavor i decisions comunes
-├── models/                models entrenats (no es versionen)
+├── models/
+│   └── gradient_boosting.joblib   model final entrenat (Pipeline de Gradient Boosting)
 └── requirements.txt
 ```
 
@@ -42,6 +43,18 @@ jupyter notebook notebooks/02_models.ipynb
 
 
 - No cal descarregar res: els notebooks fan servir `data/sample/` i donen els mateixos resultats que amb el dataset complet. La llavor (`SEED = 42`) és a `src/config.py`.
+
+### Fer servir el model final sense reentrenar
+
+`02_models.ipynb` desa el model triat a `models/gradient_boosting.joblib` (secció 10). És un `Pipeline` de scikit-learn ja entrenat amb totes les temporades de train (2015-16 a 2022-23):
+
+```python
+import joblib
+model = joblib.load("models/gradient_boosting.joblib")
+prediccions = model.predict(X)   # X: DataFrame amb els 19 atributs de la secció 2 del notebook
+```
+
+Els atributs s'han de calcular igual que al notebook, **només amb partits anteriors** al que es vol predir. Cal la mateixa versió de scikit-learn amb què s'ha desat (surt a la sortida de la cel·la).
 
 ## Resultats principals
 
